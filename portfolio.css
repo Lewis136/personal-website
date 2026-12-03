@@ -141,26 +141,28 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   color: var(--gold);
 }
 .hero-stage {
-  position: relative;
-  overflow: hidden;
+  align-self: center;
   min-width: 0;
-  background: var(--blue);
-  isolation: isolate;
+  margin: 0;
 }
-.hero-stage img, #flag-canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-#flag-canvas { opacity: 0; }
-#flag-canvas.is-ready { opacity: 1; }
-.poster-signature {
-  position: absolute;
-  right: .8rem;
-  bottom: .8rem;
+.hero-stage video {
   display: block;
-  background: var(--ink);
-  color: var(--gold);
-  padding: .45em .6em;
-  font: 700 .9rem/1.1 sans-serif;
-  letter-spacing: .1em;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #191919;
 }
+.flag-credit {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+  align-items: baseline;
+  padding-top: .45rem;
+  color: var(--gold);
+  font: .75rem/1.4 var(--technical);
+}
+.flag-credit a { text-underline-offset: .2em; }
 .hero-caption { padding: 1rem 0; }
 .hero-caption p { max-width: 54ch; color: var(--muted); font-size: 1rem; line-height: 1.52; }
 .hero-actions { display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: .75rem 1.4rem; margin: 0; }
@@ -276,7 +278,7 @@ html.motion-paused::view-transition-new(root) { animation: none; }
 }
 @media (max-width: 639px) {
   .hero, html:not(.js) .hero { padding-top: 5.25rem; }
-  .hero-poster { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .hero-poster { grid-template-columns: 1fr; gap: 1rem; }
   .hero h1 { font-size: 24cqw; }
   .hero-discipline { font-size: .7rem; }
   .hero-discipline span { display: block; }
@@ -290,7 +292,7 @@ html.motion-paused::view-transition-new(root) { animation: none; }
   .brand-name { min-height: 28px; font-size: 1.13rem; }
   .nav-cv { font-size: .65rem; padding: .65rem; gap: .4rem; }
   .project-filter button { padding-inline: .55rem; font-size: .71rem; }
-  .poster-signature { right: .45rem; bottom: .45rem; font-size: .7rem; }
+  .hero-copy { gap: .5rem; }
 }
 @media (max-width: 359px) {
   .brand-name { font-size: 1rem; }
