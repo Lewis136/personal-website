@@ -152,17 +152,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   aspect-ratio: 16 / 9;
   background: #191919;
 }
-.flag-credit {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: .25rem .75rem;
-  align-items: baseline;
-  padding-top: .45rem;
-  color: var(--gold);
-  font: .75rem/1.4 var(--technical);
-}
-.flag-credit a { text-underline-offset: .2em; }
 .hero-caption { padding: 1rem 0; }
 .hero-caption p { max-width: 54ch; color: var(--muted); font-size: 1rem; line-height: 1.52; }
 .hero-actions { display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: .75rem 1.4rem; margin: 0; }
