@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 254" fill="none" stroke="#e3c3a4" stroke-linejoin="round">
+  <defs>
+    <g id="wing">
+      <path d="M-39-6 45-155l-2-10 6 2 17 60 24 75 8 22z" transform="scale(.7)" fill="#282629"/>
+      <path d="m-20-9 51-91 6 14-22 76M17-17l30-65M25-22l30-41" opacity=".55"/>
+      <path d="M-23-53h15l26 6v4l-24 5h-17q-4-6 0-15z" fill="#18191c"/>
+      <path d="M-18-52v13m13-11v10m-3-5h29"/>
+      <path d="M91-3l33-43h9l-9 44z" fill="#282629"/>
+      <path d="M107-5l20-39m-62 35 10-2"/>
+    </g>
+  </defs>
+  <g stroke="#aaa9b9" opacity=".5" stroke-width=".75">
+    <circle cx="300" cy="127" r="106" stroke-dasharray="2 5"/>
+    <path d="M95 127H505M300 0v254" stroke-dasharray="6 5"/>
+    <path d="M118 46v162m364-162v162M98 63h404M98 191h404" opacity=".6"/>
+    <path d="M112 63h12m-6-6v12m358 122h12m-6-6v12"/>
+  </g>
+  <g transform="translate(300 127) rotate(18)">
+    <use href="#wing"/><use href="#wing" transform="scale(1 -1)"/>
+    <path d="M-151 0q0-8 34-11H66q27 0 71 10v2Q93 11 66 11h-183q-34-3-34-11Z" fill="#282629" stroke-width="1.5"/>
+    <path d="M-134-5q-6 5 0 10l5 1q-3-6 0-12ZM-113-10v20m7-20v20M71-10v20m6-19V9M88 0l50-2 3 2-3 2Z"/>
+    <path d="M-99-8H66M-99 8H66" stroke-dasharray="2 3" stroke-width="2"/>
+    <path d="M-151 0H88" opacity=".4" stroke-dasharray="10 4"/>
+  </g>
+</svg>

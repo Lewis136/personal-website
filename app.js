@@ -9,9 +9,20 @@
   const revealItems = [...document.querySelectorAll(".reveal")];
   const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
   const clamp = (value, minimum, maximum) => Math.max(minimum, Math.min(maximum, value));
-  let motionRequested = true;
+  const clock = document.querySelector("#hk-time");
+  if (clock) {
+    const formatter = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Hong_Kong", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    });
+    const updateClock = () => { clock.textContent = formatter.format(new Date()); };
+    updateClock();
+    window.setInterval(updateClock, 15000);
+  }
+
+  let motionRequested = !navigator.connection?.saveData;
   try {
-    motionRequested = localStorage.getItem("portfolio-motion") !== "off";
+    const preference = localStorage.getItem("portfolio-motion");
+    if (preference !== null) motionRequested = preference !== "off";
   } catch {
     // The page still works when site storage is unavailable.
   }
@@ -74,7 +85,7 @@
     const available = root.scrollHeight - window.innerHeight;
     if (progress) progress.style.transform = `scaleX(${clamp(available > 0 ? scrollTop / available : 0, 0, 1)})`;
     header?.classList.toggle("is-scrolled", scrollTop > 24);
-    const readingLine = Math.max(110, window.innerHeight * 0.28);
+    const readingLine = Math.max(110, Math.min(window.innerHeight * 0.28, 250));
     let current = null;
     sections.forEach((entry) => {
       if (entry.section.getBoundingClientRect().top <= readingLine) current = entry;
@@ -90,7 +101,7 @@
   function requestScrollSync() {
     if (scrollFrame === null) scrollFrame = requestAnimationFrame(syncScroll);
   }
-  window.addEventListener("scroll", requestScrollSync, { passive: true });
+  if (header) window.addEventListener("scroll", requestScrollSync, { passive: true });
   window.addEventListener("resize", requestScrollSync, { passive: true });
   window.addEventListener("load", requestScrollSync, { once: true });
   syncScroll();
@@ -107,6 +118,10 @@
   if (menuToggle && primaryNav) {
     setMenu(false);
     menuToggle.addEventListener("click", () => setMenu(menuToggle.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("focusin", event => {
+      if (!primaryNav.contains(event.target) && event.target !== menuToggle) setMenu(false);
+    });
+    window.matchMedia("(max-width: 940px)").addEventListener("change", () => setMenu(false));
     primaryNav.addEventListener("click", (event) => {
       const link = event.target.closest("a");
       if (!link || menuToggle.getAttribute("aria-expanded") !== "true") return;
@@ -152,6 +167,7 @@
     const initial = filterButtons.find((button) => button.getAttribute("aria-pressed") === "true");
     filterProjects(initial?.dataset.filter || "all");
   }
+  document.querySelectorAll(".project-details").forEach(item => item.addEventListener("toggle", requestScrollSync));
   const experienceEntries = [...document.querySelectorAll("details.experience-entry")];
   if (experienceEntries.length && !experienceEntries.some((entry) => entry.open)) experienceEntries[0].open = true;
   experienceEntries.forEach((entry) => entry.addEventListener("toggle", requestScrollSync));
@@ -180,11 +196,19 @@
     });
   });
 
-  const film = document.getElementById("flag-film");
+  const film = document.getElementById("theme-film");
   if (!film) return;
   let inView = !("IntersectionObserver" in window);
+  // Show the complete tagline while the page entrance finishes.
+  let posterHold = true;
+  const releasePoster = () => {
+    posterHold = false;
+    updateArtwork();
+  };
+  window.setTimeout(releasePoster, 1250);
+  motionButton?.addEventListener("click", releasePoster, { once: true });
   updateArtwork = () => {
-    if (!motionEnabled || !inView || document.hidden) {
+    if (posterHold || !motionEnabled || !inView || document.hidden) {
       film.pause();
       return;
     }

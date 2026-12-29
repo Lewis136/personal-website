@@ -5,6 +5,7 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const SVG_NS = "http://www.w3.org/2000/svg";
   const duration = 1600;
+  const playbackRate = 1.65;
   let currentRun = null;
   let sequence = 0;
 
@@ -216,6 +217,7 @@
       run.safetyTimer = window.setTimeout(() => finish(run), 2100);
       const animate = (element, frames, options) => {
         const animation = element.animate(frames, { fill: "both", ...options });
+        animation.playbackRate = playbackRate;
         run.animations.push(animation);
         return animation;
       };

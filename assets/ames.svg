@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" fill="none" stroke="#fff" stroke-width="1.35" stroke-linejoin="round">
+  <defs>
+    <pattern id="siding" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H8" opacity=".48"/></pattern>
+    <pattern id="tiles" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 4H12M1 0V4M7 4V8" stroke-width=".7" opacity=".55"/></pattern>
+    <g id="window" fill="#331fcd"><path d="M0 0h27v44H0zM-2 44h31v3H-2zM3 3h21v38H3z"/><path d="M3 24h21M3 13h21M10 3v21m7 0V3" stroke-width="1"/></g>
+    <g id="post"><path d="M0 0v48h-2v13h10V48H6V0M-2 4H8M-2 48H8"/></g>
+    <path id="tick" d="M-4 4l8-8"/>
+  </defs>
+  <g opacity=".55" stroke-width=".8">
+    <path d="M38 237h529M38 34h524M94 13v253M501 13v253M68 21v231M82 258h434"/>
+    <path d="M42 96H560M42 161H560M194 9v263M415 9v263" stroke-dasharray="5 5"/>
+    <use href="#tick" x="68" y="34"/><use href="#tick" x="68" y="237"/><use href="#tick" x="94" y="258"/><use href="#tick" x="501" y="258"/>
+  </g>
+  <g fill="#331fcd">
+    <path d="M133 100V47h17v53m-20-53h23v-6h-23zM423 96V45h17v51m-20-51h23v-5h-23z"/>
+    <path d="M105 96h368v141H105z"/><path d="M105 96h368v141H105z" fill="url(#siding)"/>
+    <path d="M94 96l42-50h287l59 50z" fill="url(#tiles)"/><path d="M94 96h388v5H94z"/>
+    <use href="#window" x="268" y="108"/><use href="#window" x="308" y="108"/><use href="#window" x="373" y="108"/><use href="#window" x="413" y="108"/>
+    <path d="M115 96l79-62 79 62h-12v141H127V96z"/>
+    <path d="M127 95l67-52 67 52v142H127z" fill="url(#siding)"/>
+    <path d="M112 94l82-64 82 64-4 5-78-60-78 60z"/>
+    <circle cx="194" cy="72" r="11"/><circle cx="194" cy="72" r="8"/><path d="M194 64v16m-8-8h16"/>
+    <use href="#window" x="146" y="105"/><use href="#window" x="181" y="105"/><use href="#window" x="216" y="105"/>
+    <path d="M97 169l20-22h214l19 22zM97 169h253v5H97z"/>
+    <path d="M97 169l20-22h214l19 22z" fill="url(#tiles)"/>
+    <path d="M98 229h252v8H98z"/>
+    <use href="#post" x="112" y="174"/><use href="#post" x="252" y="174"/><use href="#post" x="332" y="174"/>
+    <use href="#window" x="166" y="178"/><use href="#window" x="195" y="178"/>
+    <path d="M277 229v-50h32v50M281 229v-46h24v46M285 187h16v18h-16zM285 211h16v14h-16zM267 229h52v4h-52zM263 233h60v4h-60z"/>
+    <path d="M341 237v-77l74-52 75 52v77z"/>
+    <path d="M341 237v-77l74-52 75 52v77z" fill="url(#siding)"/>
+    <path d="M330 160l85-59 86 59-4 5-82-56-81 56zM354 237v-69h123v69M358 237v-65h115v65z"/>
+    <path d="M358 188h115m-115 16h115m-115 16h115m-92-48v65m23-65v65m23-65v65m23-65v65M404 136h22m-22 5h22m-22 5h22" opacity=".85"/>
+    <path d="M77 237H525" stroke-width="3"/>
+  </g>
+</svg>

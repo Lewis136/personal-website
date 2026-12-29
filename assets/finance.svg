@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 254" fill="none" stroke="#e3c3a4">
+  <defs>
+    <g id="circuit">
+      <path d="M74 127h151M130 82h35q14 0 23 12l18 22q9 11 23 11M130 172h35q14 0 23-12l18-22q9-11 23-11"/>
+      <circle cx="74" cy="127" r="4" fill="#e3c3a4"/><circle cx="130" cy="82" r="4"/><circle cx="130" cy="172" r="4"/>
+      <path d="M118 98h44l18 21M118 156h44l18-21" opacity=".42"/>
+    </g>
+    <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><path d="M0 0v5" opacity=".4"/></pattern>
+  </defs>
+  <g transform="translate(300 127)">
+    <circle r="105" stroke-dasharray="2 5" opacity=".62"/>
+    <circle r="82" stroke-dasharray="1 7" stroke-width="11"/>
+    <circle r="73" fill="url(#lines)"/><circle r="61" fill="#232326"/>
+    <circle r="54" stroke-dasharray="7 3" opacity=".66"/>
+    <g stroke-width="2.7" stroke-linecap="round">
+      <path d="M18-15c-2-17-36-17-36 0C-18 3 18-3 18 15S-17 33-19 15M-4-36v72M4-36v72"/>
+    </g>
+    <path d="M0-117v30M0 87v30"/>
+  </g>
+  <use href="#circuit"/><use href="#circuit" transform="translate(600 0) scale(-1 1)"/>
+</svg>
