@@ -66,3 +66,45 @@
     }
   });
 })();
+
+(() => {
+  'use strict';
+  const get = id => document.getElementById(id);
+  const sets = get('sets');
+  if (!sets) return;
+  const cells = Array.from(document.querySelectorAll('[data-margin]'));
+  const captions = ['11 cases chosen for MSE','11 cases chosen for MAE','12 cases chosen for both metrics'];
+  const stories = [
+    'This set omits row 270. RF keeps its MAE lead in runs 53 and 71.',
+    'This set keeps row 270. Only run 37 reverses under MSE.',
+    'This set omits row 270. ET wins every run under both metrics.'
+  ];
+  function selectSet() {
+    const i = Number(sets.querySelector(':checked').value);
+    let n = 0;
+    for (const cell of cells) {
+      const v = Number(cell.dataset.margin.split(' ')[i]);
+      if (v < 0) n++;
+      cell.className = v < 0 ? 'et' : 'rf';
+      cell.querySelector('b').textContent = v < 0 ? 'ET' : 'RF';
+      cell.querySelector('span').textContent = (v < 0 ? '−' : '+') + Math.abs(v).toFixed(2) + '%';
+    }
+    get('set-caption').textContent = captions[i];
+    get('flip-total').textContent = n + ' of ' + cells.length + ' rankings reverse.';
+    get('flip-story').textContent = stories[i];
+  }
+  function filterRows() {
+    const rows = document.querySelectorAll('.paired [data-extra]');
+    let shown = 0;
+    for (const row of rows) {
+      row.hidden = get('excess').checked && row.dataset.extra === '0';
+      if (!row.hidden) shown++;
+    }
+    get('result-count').textContent = shown + ' of ' + rows.length;
+  }
+  sets.addEventListener('change', selectSet);
+  get('excess').addEventListener('change', filterRows);
+  window.addEventListener('pageshow', () => { selectSet(); filterRows(); });
+  sets.hidden = get('excess-control').hidden = false;
+  selectSet(); filterRows();
+})();

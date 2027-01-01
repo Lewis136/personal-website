@@ -1,0 +1,73 @@
+dataset,uci_id,n,model_1,model_2,mse_winner,mse_hardest,mse_shared,mae_winner,mae_hardest,mae_shared,both_shared,extra
+Auto MPG,9,398,RF,ET,ET,7,7,ET,24,25,25,0
+Auto MPG,9,398,RF,HGB,mixed,,,mixed,,,,
+Auto MPG,9,398,RF,Tab,Tab,33,38,Tab,47,54,54,0
+Auto MPG,9,398,ET,HGB,mixed,,,ET,23,25,,
+Auto MPG,9,398,ET,Tab,Tab,30,33,Tab,42,43,43,0
+Auto MPG,9,398,HGB,Tab,Tab,40,42,Tab,59,65,65,0
+Computer Hardware,29,209,RF,ET,ET,4,6,ET,8,10,10,0
+Computer Hardware,29,209,RF,HGB,RF,18,24,RF,30,36,36,0
+Computer Hardware,29,209,RF,Tab,Tab,4,4,mixed,,,,
+Computer Hardware,29,209,ET,HGB,ET,17,21,ET,29,35,35,0
+Computer Hardware,29,209,ET,Tab,mixed,,,mixed,,,,
+Computer Hardware,29,209,HGB,Tab,Tab,18,20,Tab,32,37,37,0
+Servo,87,167,RF,ET,mixed,,,mixed,,,,
+Servo,87,167,RF,HGB,RF,55,65,RF,86,98,98,0
+Servo,87,167,RF,Tab,mixed,,,mixed,,,,
+Servo,87,167,ET,HGB,ET,27,31,ET,63,77,77,0
+Servo,87,167,ET,Tab,mixed,,,Tab,10,15,,
+Servo,87,167,HGB,Tab,Tab,53,57,Tab,102,109,109,0
+Forest Fires,162,517,RF,ET,RF,5,5,RF,4,4,5,0
+Forest Fires,162,517,RF,HGB,HGB,7,8,mixed,,,,
+Forest Fires,162,517,RF,Tab,Tab,36,54,Tab,36,36,54,0
+Forest Fires,162,517,ET,HGB,HGB,10,12,mixed,,,,
+Forest Fires,162,517,ET,Tab,Tab,30,42,Tab,24,27,42,0
+Forest Fires,162,517,HGB,Tab,Tab,35,49,Tab,66,77,79,2
+Concrete,165,1030,RF,ET,ET,40,46,ET,119,126,126,0
+Concrete,165,1030,RF,HGB,HGB,79,109,HGB,114,139,140,1
+Concrete,165,1030,RF,Tab,Tab,184,220,Tab,310,366,366,0
+Concrete,165,1030,ET,HGB,HGB,28,32,HGB,17,18,32,0
+Concrete,165,1030,ET,Tab,Tab,138,164,Tab,220,253,253,0
+Concrete,165,1030,HGB,Tab,Tab,111,153,Tab,250,333,333,0
+Concrete Slump,182,103,RF,ET,RF,8,8,RF,10,12,13,1
+Concrete Slump,182,103,RF,HGB,RF,7,9,RF,18,21,21,0
+Concrete Slump,182,103,RF,Tab,mixed,,,mixed,,,,
+Concrete Slump,182,103,ET,HGB,mixed,,,ET,10,11,,
+Concrete Slump,182,103,ET,Tab,mixed,,,mixed,,,,
+Concrete Slump,182,103,HGB,Tab,mixed,,,Tab,14,16,,
+Red Wine,186,1599,RF,ET,ET,15,22,ET,29,31,34,3
+Red Wine,186,1599,RF,HGB,RF,76,104,RF,89,123,127,4
+Red Wine,186,1599,RF,Tab,Tab,24,24,Tab,71,79,79,0
+Red Wine,186,1599,ET,HGB,ET,89,120,ET,107,132,137,5
+Red Wine,186,1599,ET,Tab,mixed,,,Tab,62,68,,
+Red Wine,186,1599,HGB,Tab,Tab,76,96,Tab,133,170,170,0
+Energy Efficiency,242,768,RF,ET,mixed,,,ET,26,30,,
+Energy Efficiency,242,768,RF,HGB,RF,26,31,RF,49,63,63,0
+Energy Efficiency,242,768,RF,Tab,Tab,54,66,Tab,73,85,85,0
+Energy Efficiency,242,768,ET,HGB,ET,30,32,ET,63,66,66,0
+Energy Efficiency,242,768,ET,Tab,Tab,28,36,Tab,36,42,43,1
+Energy Efficiency,242,768,HGB,Tab,Tab,66,78,Tab,109,135,135,0
+Yacht,243,308,RF,ET,mixed,,,RF,9,9,,
+Yacht,243,308,RF,HGB,RF,43,46,RF,55,66,68,2
+Yacht,243,308,RF,Tab,Tab,36,40,Tab,72,90,90,0
+Yacht,243,308,ET,HGB,ET,47,53,ET,55,68,71,3
+Yacht,243,308,ET,Tab,Tab,50,66,Tab,98,116,117,1
+Yacht,243,308,HGB,Tab,Tab,127,203,Tab,145,208,211,3
+Airfoil,291,1503,RF,ET,ET,213,280,ET,295,382,382,0
+Airfoil,291,1503,RF,HGB,RF,18,21,mixed,,,,
+Airfoil,291,1503,RF,Tab,Tab,523,672,Tab,651,761,761,0
+Airfoil,291,1503,ET,HGB,ET,122,155,ET,206,253,253,0
+Airfoil,291,1503,ET,Tab,Tab,336,452,Tab,463,567,567,0
+Airfoil,291,1503,HGB,Tab,Tab,519,685,Tab,655,802,802,0
+Real Estate,477,414,RF,ET,RF,10,11,RF,11,11,12,1
+Real Estate,477,414,RF,HGB,mixed,,,RF,19,24,,
+Real Estate,477,414,RF,Tab,mixed,,,Tab,18,19,,
+Real Estate,477,414,ET,HGB,mixed,,,mixed,,,,
+Real Estate,477,414,ET,Tab,Tab,23,26,Tab,30,33,34,1
+Real Estate,477,414,HGB,Tab,Tab,20,21,Tab,37,43,43,0
+QSAR toxicity,505,546,RF,ET,ET,15,21,ET,31,35,35,0
+QSAR toxicity,505,546,RF,HGB,mixed,,,mixed,,,,
+QSAR toxicity,505,546,RF,Tab,Tab,32,36,Tab,61,65,65,0
+QSAR toxicity,505,546,ET,HGB,ET,22,24,ET,35,37,37,0
+QSAR toxicity,505,546,ET,Tab,Tab,27,29,Tab,49,52,52,0
+QSAR toxicity,505,546,HGB,Tab,Tab,49,51,Tab,75,85,85,0
