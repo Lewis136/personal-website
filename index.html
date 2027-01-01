@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#181818">
-    <meta name="description" content="Lewis Zhang is a Computer Science undergraduate at PolyU in Hong Kong. Explore his current research on AI agents and his projects in machine learning and software development.">
+    <meta name="description" content="Lewis Zhang is a Computer Science undergraduate at PolyU in Hong Kong. Read five project reports on AI tutoring, house prices, finance and aircraft maintenance, and explore his research on AI agents.">
     <meta property="og:title" content="Lewis Zhang | Applied AI &amp; Software">
     <meta property="og:description" content="Selected projects and experience in machine learning, software development and finance.">
     <meta property="og:type" content="website">
@@ -14,8 +14,9 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/lewis-icon.svg">
     <link rel="stylesheet" href="styles.css?v=20261229c">
     <link rel="stylesheet" href="flight.css?v=20261030">
-    <link rel="stylesheet" href="portfolio.css?v=amespaper1">
-    <script src="app.js?v=20261229c" defer></script>
+    <link rel="stylesheet" href="portfolio.css?v=reports2">
+    <script src="app.js?v=reports2" defer></script>
+    <script src="tutor.js?v=1" defer></script>
     <script src="flight.js?v=20261229c" defer></script>
   </head>
   <body>
@@ -110,7 +111,7 @@
             <p class="paper-summary">Among 125 homes in our Ames project, only one pair could reverse the model ranking in all four validation runs. I tested how often the same cases matter across 12 more datasets.</p>
             <div class="paper-actions">
               <a class="button button-gold" href="assets/ames-ranking-audit.pdf" type="application/pdf" target="_blank" rel="noopener">Read paper (PDF)</a>
-              <a class="text-link" href="ames-house-prices.html">Ames case study</a>
+              <a class="text-link" href="ames-ranking-audit.html">Explore the experiments</a>
             </div>
           </div>
           <div class="paper-result">
@@ -121,26 +122,28 @@
         </article>
       </section>
       <section class="projects-section section-shell section-pad" id="projects" aria-labelledby="projects-title">
-        <div class="section-intro reveal">
-          <h2 class="display-heading" id="projects-title">Selected <em>work.</em></h2><span class="project-count" aria-live="polite" data-project-count>5 projects</span>
+        <div class="section-intro reveal" id="reports">
+          <h2 class="display-heading" id="projects-title">Selected <em>work.</em></h2><span class="project-count" aria-live="polite" data-project-count>7 projects</span>
         </div>
         <div class="project-toolbar reveal">
           <div class="project-filter" role="group" aria-label="Filter selected work">
             <button type="button" data-filter="all" aria-pressed="true">All work</button>
+            <button type="button" data-filter="reports" aria-pressed="false">Reports (5)</button>
             <button type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button type="button" data-filter="finance" aria-pressed="false">Finance</button>
             <button type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
             <button type="button" data-filter="leadership" aria-pressed="false">Leadership</button>
           </div>
         </div>
         <div class="project-grid">
-          <article class="project-card project-ames reveal" data-category="ai" id="ames" aria-labelledby="ames-title">
+          <article class="project-card project-ames reveal" data-category="ai reports" id="ames" aria-labelledby="ames-title">
             <div class="ames-copy">
-              <p class="ames-kicker">POLYU DATA MINING · TEAM PROJECT · 2026</p>
+              <p class="ames-kicker">KAGGLE · POLYU DSAI4204 · 2026</p>
               <h3 id="ames-title">Ames House Price <em>Prediction</em></h3>
-              <p>Our two-person team placed first in the class. We used 1,460 sales in Ames, Iowa, to compare house price models and traced a change in their ranking to two unusual homes.</p>
+              <p>Our two-person team placed first in the class. We tested five model versions on 1,460 sales and found two unusually large houses that could reverse the model ranking within one group of homes.</p>
               <div class="paper-actions">
                 <a class="button button-gold" href="ames-house-prices.html">Read the case study</a>
-                <a class="text-link" href="assets/ames-ranking-audit.pdf" type="application/pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+                <a class="text-link report-link" href="papers/ames-house-prices.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="Ames House Price Prediction report (PDF, opens in a new tab)">Team report (PDF)</a>
               </div>
             </div>
             <div class="ames-result">
@@ -158,45 +161,113 @@
               <p><strong>20.0% lower</strong> Kaggle log-RMSE over five versions.</p>
             </div>
           </article>
-          <article class="project-card project-featured reveal" data-category="ai">
-            <div class="project-visual visual-finance" aria-hidden="true">
-              <img src="assets/finance.svg" alt="" width="600" height="254" loading="lazy">
+          <article class="project-card report-project reveal" id="tutor" data-category="ai reports" aria-labelledby="tutor-title">
+            <div class="project-visual visual-tutor" aria-hidden="true">
+              <img src="assets/tutor.svg" alt="" width="600" height="254" loading="lazy">
             </div>
             <div class="project-content">
               <div class="project-overline">
-                <span>2026 HKSI CASE COMPETITION</span><span>NOV 2025 — JAN 2026</span>
+                <span>POLYU COMP4431</span><span>COURSE PROJECT</span>
               </div>
-              <h3>Personal Finance <em>AI Agent</em></h3>
-              <p>I led a team in the HKSI case competition to build an AI agent for personal finance questions.</p>
+              <h3 id="tutor-title">AI Tutor <em>for AI Learning</em></h3>
+              <p>Our four-person team built a tutor that draws on course materials and quiz history. Students can ask about a diagram, take a hint and practise a topic they missed.</p>
+              <div class="report-actions">
+                <a class="button button-gold" href="https://www.coze.com/store/agent/7618153248582893573?from=store_search_suggestion&amp;bid=6jh746pr4h005" target="_blank" rel="noopener">Open in Coze</a>
+                <a class="text-link report-link" href="papers/ai-tutor.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="AI Tutor for AI Learning report (PDF, opens in a new tab)">Report (PDF)</a>
+              </div>
               <div class="project-foot">
-                <span>TEAM CAPTAIN · AI APPLICATION</span>
                 <details class="project-details">
-                  <summary>Project details <span aria-hidden="true">+</span></summary>
+                  <summary>Project details &amp; sample quiz <span aria-hidden="true">+</span></summary>
                   <div>
-                    <p><strong>My contribution</strong> I led the competition team and helped develop the agent for personal finance guidance.</p>
-                    <p><strong>The context</strong> Built for the 2026 HKSI Case Competition.</p>
+                    <p><strong>How it works</strong> The tutor retrieves course notes and uses a SQL database to track attempts, hints and answers by topic. It can turn a mistake into a review exercise.</p>
+                    <div class="tutor-demo" hidden>
+                      <fieldset>
+                        <legend>Try a sample question</legend>
+                        <p>A has children B and C. B has children D and E. In breadth-first search, you expand A, then B. Which node comes next?</p>
+                        <div class="tutor-choices">
+                          <button type="button" data-node="C">C</button>
+                          <button type="button" data-node="D">D</button>
+                          <button type="button" data-node="E">E</button>
+                          <button type="button" data-hint>Hint</button>
+                        </div>
+                      </fieldset>
+                      <p class="tutor-feedback" role="status"></p>
+                      <button type="button" class="text-link" data-review hidden>Try a follow-up</button>
+                    </div>
                   </div>
                 </details>
               </div>
             </div>
           </article>
-          <article class="project-card reveal" data-category="engineering">
+          <article class="project-card report-project reveal" id="point72" data-category="finance reports" aria-labelledby="point72-title">
+            <div class="project-visual visual-nabtesco" aria-hidden="true">
+              <img src="assets/nabtesco.svg" alt="" width="600" height="254" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-overline">
+                <span>POINT72 × HKU TRADING GROUP</span><span>MAR 2026</span>
+              </div>
+              <h3 id="point72-title">Nabtesco <em>Stock Pitch</em></h3>
+              <p>How much of a robotics boom was already in the share price? I revisited our team’s first-round pitch against Nabtesco’s financial statements and reconstructed all 25 valuation scenarios.</p>
+              <div class="report-actions">
+                <a class="button report-link" href="papers/nabtesco-valuation.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="Nabtesco Stock Pitch report (PDF, opens in a new tab)">Read report (PDF)</a>
+                <a class="text-link data-file" download href="papers/nabtesco-sensitivity.csv">Valuation grid (CSV) ↓</a>
+              </div>
+              <div class="project-foot">
+                <details class="project-details">
+                  <summary>Project details <span aria-hidden="true">+</span></summary>
+                  <div>
+                    <p><strong>The competition</strong> Our team, The Big Short, chose a Japanese manufacturer of precision gears for industrial robots. I worked on the price analysis using market trends and company results.</p>
+                    <p><strong>What changed on review</strong> FY2025 earnings attributable to the parent rose. The report explains how that affected our original thesis and why the target on the cover differed from the valuation table.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </article>
+          <article class="project-card report-project reveal" id="hksi" data-category="ai finance reports" aria-labelledby="hksi-title">
+            <div class="project-visual visual-finance" aria-hidden="true">
+              <img src="assets/finance.svg" alt="" width="600" height="254" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-overline">
+                <span>HKSI CASE COMPETITION 2026</span><span>NOV 2025 — JAN 2026</span>
+              </div>
+              <h3 id="hksi-title">Personal Finance <em>AI Agent</em></h3>
+              <p>I led our team in developing a personal finance agent for a KPMG case. In a follow-up study, I tested when an agent needs to ask about payday before answering a savings question.</p>
+              <div class="report-actions">
+                <a class="button report-link" href="papers/personal-finance-agent.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="Personal Finance AI Agent report (PDF, opens in a new tab)">Read report (PDF)</a>
+                <a class="text-link data-file" download href="papers/savings-cases.csv">600 cases (CSV) ↓</a>
+              </div>
+              <div class="project-foot">
+                <details class="project-details">
+                  <summary>Project details <span aria-hidden="true">+</span></summary>
+                  <div>
+                    <p><strong>The original project</strong> We explored how an AI agent could help people manage their personal finances during the competition’s coaching round.</p>
+                    <p><strong>After the competition</strong> I tested 600 simulated cash flows. Of the 450 transfers that passed a month-end check, 140 left too little money in the account earlier in the month.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </article>
+          <article class="project-card report-project reveal" id="aircraft" data-category="engineering reports" aria-labelledby="aircraft-title">
             <div class="project-visual visual-aircraft" aria-hidden="true">
               <img src="assets/aircraft.svg" alt="" width="600" height="254" loading="lazy">
             </div>
             <div class="project-content">
               <div class="project-overline">
-                <span>CYBERPORT ENTREPRENEURSHIP COMPETITION</span><span>FEB — APR 2025</span>
+                <span>CYBERPORT CUPP 2025</span><span>FEB — APR 2025</span>
               </div>
-              <h3>Aircraft Maintenance <em>Cost Model</em></h3>
-              <p>A model for understanding aircraft maintenance costs, paired with a proposal video nominated by the university.</p>
+              <h3 id="aircraft-title">Aircraft Maintenance <em>Cost Model</em></h3>
+              <p>I built a cost model for our proposal to flag potential aircraft defects and trace inspection records. The report asks how much extra review would offset the time saved.</p>
+              <div class="report-actions">
+                <a class="button report-link" href="papers/aircraft-maintenance.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="Aircraft Maintenance Cost Model report (PDF, opens in a new tab)">Read report (PDF)</a>
+              </div>
               <div class="project-foot">
-                <span>TEAM MEMBER · MODEL DEVELOPMENT</span>
                 <details class="project-details">
                   <summary>Project details <span aria-hidden="true">+</span></summary>
                   <div>
-                    <p><strong>My contribution</strong> Developed an aircraft maintenance cost model and helped produce the proposal video for the Hong Kong Cyberport Entrepreneurship Competition.</p>
-                    <p><strong>The outcome</strong> The proposal video received a school nomination.</p>
+                    <p><strong>The proposal</strong> Our PolyU team entered the Cyberport University Partnership Programme. I also helped produce the proposal video, which received a university nomination.</p>
+                    <p><strong>Cost analysis</strong> The report examines expense lines at United and Cathay, then uses a hypothetical inspection workload to calculate a break-even point.</p>
                   </div>
                 </details>
               </div>

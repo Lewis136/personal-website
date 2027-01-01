@@ -162,10 +162,22 @@
     });
     requestScrollSync();
   }
-  filterButtons.forEach((button) => button.addEventListener("click", () => filterProjects(button.dataset.filter || "all", true)));
   if (filterButtons.length) {
-    const initial = filterButtons.find((button) => button.getAttribute("aria-pressed") === "true");
-    filterProjects(initial?.dataset.filter || "all");
+    function filterFromHash() {
+      if (location.hash === "#reports") filterProjects("reports", true);
+      else if (location.hash === "#projects" || projectCards.some(card => card.id && "#" + card.id === location.hash)) {
+        filterProjects("all", true);
+      }
+    }
+    filterButtons.forEach((button) => button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+      filterProjects(filter, true);
+      if (filter === "reports" || location.hash === "#reports" || projectCards.some(card => card.id && "#" + card.id === location.hash)) {
+        history.replaceState(history.state, "", filter === "reports" ? "#reports" : "#projects");
+      }
+    }));
+    filterFromHash();
+    window.addEventListener("hashchange", filterFromHash);
   }
   document.querySelectorAll(".project-details").forEach(item => item.addEventListener("toggle", requestScrollSync));
   const experienceEntries = [...document.querySelectorAll("details.experience-entry")];

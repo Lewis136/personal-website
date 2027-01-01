@@ -6,6 +6,10 @@ Open `index.html` directly or serve this directory with any static server. No bu
 
 - `index.html` contains the research section (linked with #research), the illustrative refund example, project categories and links to the CV.
 - `ames-house-prices.html` contains the case study and original score table. Edit its five table rows to update the chart. Keep the introductory text and homepage summary consistent with any new scores.
+- `#reports` opens the five public reports in the project filter. `#tutor`, `#point72`, `#hksi`, `#aircraft` and `#ames` link to individual projects.
+- `papers/` contains four competition reports, one COMP4431 project report and two CSV files. The savings data are synthetic. The Nabtesco grid documents a March 2026 stock pitch.
+- `tutor.js` runs a local two-question graph search exercise. The Coze link opens the team's deployed agent.
+- `ames-ranking-audit.html` presents the separate follow-up research. Its preprint and comparison data live under `assets/`.
 - `scores.js` reads the score table and supports click, touch, arrow keys, Home and End.
 - `styles.css` contains fonts, shared navigation, accessibility and motion styles. `portfolio.css` handles page layouts.
 - `app.js` controls navigation, project filters, the Hong Kong clock, copy feedback and motion preferences.

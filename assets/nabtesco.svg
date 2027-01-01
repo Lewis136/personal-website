@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 254" stroke="#e3c3a4" fill="none">
+<path d="M106 25V204" opacity=".32" stroke-dasharray="2 5"/>
+<text x="106" y="229" fill="#e3c3a4" stroke="none" font-size="16" font-family="monospace" text-anchor="middle">8×</text>
+<path d="M201 25V204" opacity=".32" stroke-dasharray="2 5"/>
+<text x="201" y="229" fill="#e3c3a4" stroke="none" font-size="16" font-family="monospace" text-anchor="middle">10×</text>
+<path d="M296 25V204" opacity=".32" stroke-dasharray="2 5"/>
+<text x="296" y="229" fill="#e3c3a4" stroke="none" font-size="16" font-family="monospace" text-anchor="middle">12×</text>
+<path d="M391 25V204" opacity=".32" stroke-dasharray="2 5"/>
+<text x="391" y="229" fill="#e3c3a4" stroke="none" font-size="16" font-family="monospace" text-anchor="middle">14×</text>
+<path d="M486 25V204" opacity=".32" stroke-dasharray="2 5"/>
+<text x="486" y="229" fill="#e3c3a4" stroke="none" font-size="16" font-family="monospace" text-anchor="middle">16×</text>
+<path d="M96 204.0H505" opacity=".42"/>
+<text x="80" y="209.0" fill="#e3c3a4" stroke="none" font-size="15" font-family="monospace" text-anchor="end">1,000</text>
+<path d="M96 140.0H505" opacity=".42"/>
+<text x="80" y="145.0" fill="#e3c3a4" stroke="none" font-size="15" font-family="monospace" text-anchor="end">3,000</text>
+<path d="M96 76.0H505" opacity=".42"/>
+<text x="80" y="81.0" fill="#e3c3a4" stroke="none" font-size="15" font-family="monospace" text-anchor="end">5,000</text>
+<text x="80" y="35" fill="#e3c3a4" stroke="none" font-size="15" font-family="monospace" text-anchor="end">JPY</text>
+<path d="M96 88.8H511" stroke-dasharray="6 5" opacity=".7"/>
+<text x="521" y="93.8" fill="#e3c3a4" stroke="none" font-size="15" font-family="monospace" text-anchor="start">4,600</text>
+<polyline opacity="0.6" stroke-width="1.2" points="106,189.48 201,178.78 296,168.08 391,157.37 486,146.67"/>
+<circle cx="106" cy="189.48" r="2.7" fill="#232326"/>
+<circle cx="201" cy="178.78" r="2.7" fill="#232326"/>
+<circle cx="296" cy="168.08" r="2.7" fill="#232326"/>
+<circle cx="391" cy="157.37" r="2.7" fill="#232326"/>
+<circle cx="486" cy="146.67" r="2.7" fill="#232326"/>
+<polyline opacity="0.6" stroke-width="1.2" points="106,175.21 201,160.94 296,146.67 391,132.39 486,118.12"/>
+<circle cx="106" cy="175.21" r="2.7" fill="#232326"/>
+<circle cx="201" cy="160.94" r="2.7" fill="#232326"/>
+<circle cx="296" cy="146.67" r="2.7" fill="#232326"/>
+<circle cx="391" cy="132.39" r="2.7" fill="#232326"/>
+<circle cx="486" cy="118.12" r="2.7" fill="#232326"/>
+<polyline opacity="1" stroke-width="3" points="106,160.94 201,143.1 296,125.26 391,107.42 486,89.58"/>
+<circle cx="106" cy="160.94" r="4.7" fill="#e3c3a4"/>
+<circle cx="201" cy="143.1" r="4.7" fill="#e3c3a4"/>
+<circle cx="296" cy="125.26" r="4.7" fill="#e3c3a4"/>
+<circle cx="391" cy="107.42" r="4.7" fill="#e3c3a4"/>
+<circle cx="486" cy="89.58" r="4.7" fill="#e3c3a4"/>
+<polyline opacity="0.6" stroke-width="1.2" points="106,146.67 201,125.26 296,103.85 391,82.44 486,61.03"/>
+<circle cx="106" cy="146.67" r="2.7" fill="#232326"/>
+<circle cx="201" cy="125.26" r="2.7" fill="#232326"/>
+<circle cx="296" cy="103.85" r="2.7" fill="#232326"/>
+<circle cx="391" cy="82.44" r="2.7" fill="#232326"/>
+<circle cx="486" cy="61.03" r="2.7" fill="#232326"/>
+<polyline opacity="0.6" stroke-width="1.2" points="106,132.39 201,107.42 296,82.44 391,57.46 486,32.49"/>
+<circle cx="106" cy="132.39" r="2.7" fill="#232326"/>
+<circle cx="201" cy="107.42" r="2.7" fill="#232326"/>
+<circle cx="296" cy="82.44" r="2.7" fill="#232326"/>
+<circle cx="391" cy="57.46" r="2.7" fill="#232326"/>
+<circle cx="486" cy="32.49" r="2.7" fill="#232326"/>
+<circle cx="201" cy="143.1" r="11" stroke-width="1.8"/></svg>

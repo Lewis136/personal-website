@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 254" fill="none" stroke="#e3c3a4">
+  <g stroke-width="1.4">
+    <path d="M300 44v19q0 9-10 9h-75q-14 0-14 14v35m99-58q0 9 10 9h75q14 0 14 14v35M201 121v28q0 10-10 10h-34q-11 0-11 11v37m55-58q0 10 10 10h34q11 0 11 11v37m143-86v86"/>
+    <g stroke-dasharray="3 5" opacity=".65">
+      <path d="M66 44h180m108 0h180M66 121h88m95 0h102m95 0h88M66 207h35m198 0h57m88 0h90"/>
+      <circle cx="300" cy="44" r="34"/><circle cx="201" cy="121" r="34"/>
+    </g>
+    <g fill="#e3c3a4"><circle cx="300" cy="44" r="23"/><circle cx="201" cy="121" r="23"/></g>
+    <g fill="#232326"><circle cx="399" cy="121" r="23"/><circle cx="146" cy="207" r="23"/><circle cx="256" cy="207" r="23"/><circle cx="399" cy="207" r="23"/></g>
+  </g>
+  <g fill="#e3c3a4" stroke="none" font-size="23" font-family="monospace" text-anchor="middle">
+    <g fill="#232326"><text x="300" y="52">A</text><text x="201" y="129">B</text></g>
+    <text x="399" y="129">C</text><text x="146" y="215">D</text><text x="256" y="215">E</text><text x="399" y="215">F</text>
+  </g>
+</svg>
