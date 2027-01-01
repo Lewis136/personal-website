@@ -14,7 +14,7 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/lewis-icon.svg">
     <link rel="stylesheet" href="styles.css?v=20261229c">
     <link rel="stylesheet" href="flight.css?v=20261030">
-    <link rel="stylesheet" href="portfolio.css?v=20261229e">
+    <link rel="stylesheet" href="portfolio.css?v=amespaper1">
     <script src="app.js?v=20261229c" defer></script>
     <script src="flight.js?v=20261229c" defer></script>
   </head>
@@ -103,6 +103,22 @@
             </div>
           </div>
         </article>
+        <article class="paper-entry" id="ames-paper" aria-labelledby="paper-title">
+          <div>
+            <p class="paper-label">Preprint · Yiheng (Lewis) Zhang · 8 pages</p>
+            <h3 id="paper-title"><a href="assets/ames-ranking-audit.pdf" type="application/pdf" target="_blank" rel="noopener">Can the Same Cases Reverse a Model Ranking in Every Repeat of Cross-Validation?</a></h3>
+            <p class="paper-summary">Among 125 homes in our Ames project, only one pair could reverse the model ranking in all four validation runs. I tested how often the same cases matter across 12 more datasets.</p>
+            <div class="paper-actions">
+              <a class="button button-gold" href="assets/ames-ranking-audit.pdf" type="application/pdf" target="_blank" rel="noopener">Read paper (PDF)</a>
+              <a class="text-link" href="ames-house-prices.html">Ames case study</a>
+            </div>
+          </div>
+          <div class="paper-result">
+            <p class="paper-label">Mean squared error</p>
+            <p class="paper-count">50 <span>of</span> 55</p>
+            <p>comparisons with a consistent winner required more cases to reverse all five rankings together than to reverse the hardest one alone.</p>
+          </div>
+        </article>
       </section>
       <section class="projects-section section-shell section-pad" id="projects" aria-labelledby="projects-title">
         <div class="section-intro reveal">
@@ -121,8 +137,11 @@
             <div class="ames-copy">
               <p class="ames-kicker">POLYU DATA MINING · TEAM PROJECT · 2026</p>
               <h3 id="ames-title">Ames House Price <em>Prediction</em></h3>
-              <p>We predicted house prices from 1,460 sales in Ames, Iowa. In one validation test, just two unusual homes explained the improvement. We compared models across five folds and tested different blends.</p>
-              <a class="button button-gold" href="ames-house-prices.html">Read the case study</a>
+              <p>Our two-person team placed first in the class. We used 1,460 sales in Ames, Iowa, to compare house price models and traced a change in their ranking to two unusual homes.</p>
+              <div class="paper-actions">
+                <a class="button button-gold" href="ames-house-prices.html">Read the case study</a>
+                <a class="text-link" href="assets/ames-ranking-audit.pdf" type="application/pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+              </div>
             </div>
             <div class="ames-result">
               <img class="blueprint" src="assets/ames.svg" width="600" height="282" alt="">
